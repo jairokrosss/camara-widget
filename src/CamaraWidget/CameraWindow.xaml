@@ -1,0 +1,3 @@
+<Window x:Class="CamaraWidget.CameraWindow" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" WindowStyle="None" ResizeMode="CanResize" Background="Black" ShowInTaskbar="False" MinWidth="240" MinHeight="135" MouseLeftButtonDown="Window_MouseLeftButtonDown">
+  <Grid x:Name="VideoHost"/>
+</Window>

@@ -1,0 +1,7 @@
+<Window x:Class="CamaraWidget.Dialogs.HistoryWindow" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Title="Historial de cámaras" Width="900" Height="620" WindowStartupLocation="CenterScreen" Background="#11151A" Foreground="White">
+  <Grid Margin="14"><Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="*"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+    <TextBlock x:Name="Summary" FontSize="16" FontWeight="SemiBold" Margin="0,0,0,12"/>
+    <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto"><ItemsControl x:Name="Events"><ItemsControl.ItemsPanel><ItemsPanelTemplate><WrapPanel/></ItemsPanelTemplate></ItemsControl.ItemsPanel><ItemsControl.ItemTemplate><DataTemplate><Button Tag="{Binding Path}" Click="OpenEvent_Click" Width="260" Height="190" Margin="6" Padding="4"><StackPanel><Image Source="{Binding Path}" Height="145" Stretch="UniformToFill"/><TextBlock Text="{Binding Camera}" HorizontalAlignment="Left" FontWeight="SemiBold"/><TextBlock Text="{Binding When}" HorizontalAlignment="Left" FontSize="11"/></StackPanel></Button></DataTemplate></ItemsControl.ItemTemplate></ItemsControl></ScrollViewer>
+    <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,12,0,0"><Button Content="Abrir carpeta" Click="OpenFolder_Click" Margin="0,0,8,0"/><Button Content="Cerrar" Click="Close_Click"/></StackPanel>
+  </Grid>
+</Window>

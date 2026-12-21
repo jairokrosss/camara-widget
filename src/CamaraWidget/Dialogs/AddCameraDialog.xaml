@@ -1,0 +1,9 @@
+<Window x:Class="CamaraWidget.Dialogs.AddCameraDialog" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Title="Agregar cámara" Width="490" Height="360" ResizeMode="NoResize" WindowStartupLocation="CenterOwner" Background="#171B21" Foreground="White">
+  <Grid Margin="22"><Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="*"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+    <TextBlock Text="Nombre"/><TextBox x:Name="NameBox" Grid.Row="1" Margin="0,5,0,13" Padding="7" Text="Cámara"/>
+    <StackPanel Grid.Row="2"><TextBlock Text="URL de video RTSP, HLS o MJPEG"/><TextBox x:Name="UrlBox" Margin="0,5,0,4" Padding="7" ToolTip="Ejemplo: rtsp://192.168.1.20:554/stream1"/><TextBlock Text="No pegues la dirección del panel de administración de la cámara." Foreground="#9AA7B4" FontSize="11" Margin="0,0,0,10"/></StackPanel>
+    <Grid Grid.Row="3"><Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition/></Grid.ColumnDefinitions><StackPanel Margin="0,0,7,0"><TextBlock Text="Usuario (opcional)"/><TextBox x:Name="UserBox" Margin="0,5,0,0" Padding="7"/></StackPanel><StackPanel Grid.Column="1" Margin="7,0,0,0"><TextBlock x:Name="PasswordLabel" Text="Contraseña (opcional)"/><PasswordBox x:Name="PasswordBox" Margin="0,5,0,0" Padding="7"/></StackPanel></Grid>
+    <TextBlock x:Name="ErrorText" Grid.Row="4" Margin="0,12,0,0" Foreground="#FF8C8C" TextWrapping="Wrap"/>
+    <StackPanel Grid.Row="5" Orientation="Horizontal" HorizontalAlignment="Right"><Button Content="Cancelar" Margin="0,0,8,0" Click="Cancel_Click"/><Button x:Name="SaveButton" Content="Agregar" Background="#1677A8" Click="Add_Click"/></StackPanel>
+  </Grid>
+</Window>

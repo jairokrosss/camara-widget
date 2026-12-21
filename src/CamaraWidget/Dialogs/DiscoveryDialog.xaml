@@ -1,0 +1,7 @@
+<Window x:Class="CamaraWidget.Dialogs.DiscoveryDialog" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Title="Descubrir cámaras ONVIF" Width="580" Height="380" WindowStartupLocation="CenterOwner" Background="#171B21" Foreground="White">
+  <Grid Margin="20"><Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="*"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+    <TextBlock Text="Buscando dispositivos ONVIF en tu red local… ONVIF detecta el equipo, pero la URL de video y las credenciales pueden requerir datos del fabricante." TextWrapping="Wrap" Margin="0,0,0,12"/>
+    <ListBox x:Name="Devices" Grid.Row="1" DisplayMemberPath="XAddr" Background="#0E1116" Foreground="White"/>
+    <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,12,0,0"><Button Content="Cerrar" Margin="0,0,8,0" Click="Close_Click"/><Button x:Name="UseButton" Content="Usar dirección" Background="#1677A8" IsEnabled="False" Click="Use_Click"/></StackPanel>
+  </Grid>
+</Window>
